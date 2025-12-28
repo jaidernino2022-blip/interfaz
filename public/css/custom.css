@@ -1,0 +1,82 @@
+/* Estilos personalizados para los ejercicios */
+
+/* --- Ejercicio 2: Formulario --- */
+
+.form-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-container h1 {
+    margin-bottom: 1.5rem;
+    color: #333;
+    text-align: center;
+}
+
+/* Estilos para validación visual */
+.form-control:not(:placeholder-shown):invalid {
+    border-color: #dc3545;
+}
+
+.form-control:not(:placeholder-shown):valid {
+    border-color: #198754;
+}
+
+.invalid-feedback {
+    display: none;
+    color: #dc3545;
+    font-size: 0.875em;
+    margin-top: 0.25rem;
+}
+
+/* Mostrar mensaje de error cuando el campo es inválido y no es el placeholder */
+.form-control:not(:placeholder-shown):invalid ~ .invalid-feedback {
+    display: block;
+}
+
+.submit-btn {
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* --- Ejercicio 3: Dashboard --- */
+.sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    background-color: #343a40;
+    padding-top: 1.5rem;
+}
+
+.sidebar .nav-link {
+    color: #adb5bd;
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+    color: #fff;
+    background-color: #495057;
+}
+
+.sidebar .nav-link .fa {
+    margin-right: 10px;
+}
+
+.info-card {
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
